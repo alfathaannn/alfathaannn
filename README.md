@@ -23,6 +23,7 @@
 </div>
 
 <!-- Grafik Kontribusi Pacman (diperbarui otomatis oleh .github/workflows/pacman.yml) -->
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alfathaannn/alfathaannn/output/pacman-contribution-graph-dark.svg" />
