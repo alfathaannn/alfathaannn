@@ -2,6 +2,8 @@
   <img src="./images/hero-banner.svg" alt="alfathaannn Web Developer" width="100%" />
 </div>
 
+
+
 <div align="center">
   <img src="./images/status-ticker.svg" alt="Sorotan Keahlian alfathaannn" width="100%" />
 </div>
